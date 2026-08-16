@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0d0d0d;
+  font-family: 'Courier New', monospace;
+}
+.clock-card {
+    background-color: #1a1a1a;
+    border-radius: 20px;
+    box-shadow: 0 0px 30px rgba(0, 255, 200, 0.15);
+    text-align: center;
+    padding:40px 60px;
+    color: #00ffcc;
+}
+#time{
+  font-size: 3.5rem;  
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc55;
+  letter-spacing: 3px;
+}
+#date{
+    margin-top: 15px;
+  font-size: 1.1rem;
+  color: #999;
+  letter-spacing: 1px;
+}
